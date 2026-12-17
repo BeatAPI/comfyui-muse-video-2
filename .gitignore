@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+output/
+.DS_Store
+*.mp4
+*.png
+*.webp
+*.jpg
+!assets/readme-hero.webp

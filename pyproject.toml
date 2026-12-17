@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-muse-video-2"
+description = "ComfyUI custom nodes for Meta Muse Video 2 ($0.01/s, 87.5% off official $0.08/s) and Muse Image 2 ($0.008/img flat) via BeatAPI."
+version = "0.1.0"
+license = { file = "LICENSE" }
+dependencies = ["Pillow>=10.0.0", "numpy>=1.24.0"]
+
+[project.urls]
+Repository = "https://github.com/BeatAPI/comfyui-muse-video-2"
+Homepage = "https://docs.beatapi.io/api-reference/video-api/muse-video-2"
+Documentation = "https://docs.beatapi.io/api-reference/video-api/muse-video-2"
+
+[tool.comfy]
+PublisherId = "beatapi"
+DisplayName = "BeatAPI Muse Video 2 & Muse Image 2 Nodes"

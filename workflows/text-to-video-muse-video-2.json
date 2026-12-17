@@ -1,0 +1,45 @@
+{
+  "last_node_id": 1,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "BeatAPIMuseVideo2Node",
+      "pos": [120, 140],
+      "size": [440, 380],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        { "name": "video_path", "type": "STRING", "links": null },
+        { "name": "video_url", "type": "STRING", "links": null },
+        { "name": "task_id", "type": "STRING", "links": null },
+        { "name": "cost_usd", "type": "FLOAT", "links": null }
+      ],
+      "properties": {
+        "Node name for S&R": "BeatAPIMuseVideo2Node"
+      },
+      "widgets_values": [
+        "A red vintage tram climbs a steep hillside street at sunrise, the camera follows it from the side, bells ringing and seagulls calling",
+        10,
+        "16:9",
+        "",
+        "",
+        "beatapi_muse_video_2_t2v",
+        "",
+        "",
+        1800
+      ]
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "beatapi_workflow": "text-to-video-muse-video-2",
+    "model": "muse-video-2",
+    "estimated_cost_usd": 0.1
+  },
+  "version": 0.4
+}
