@@ -1,5 +1,7 @@
 <a href="https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2"><img src="./assets/readme-hero.webp" width="100%" alt="ComfyUI Custom Nodes for Meta Muse Video 2 and Muse Image 2 via BeatAPI"></a>
 
+**Watch Walkthrough (YouTube):** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) (`00:00` Live Test · `00:35` Image 2 Prompts · `01:12` `reference_images` JSON · `03:00` Pricing & Retries)
+
 [Muse Video 2 Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2) · [Muse Image 2 Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2) · [API Docs](https://beatapi.io/docs?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2) · [Dashboard](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2)
 
 # ComfyUI Custom Nodes for Meta Muse Video 2 & Muse Image 2 (BeatAPI)
