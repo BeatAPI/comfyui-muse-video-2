@@ -7,7 +7,7 @@ dependencies = ["Pillow>=10.0.0", "numpy>=1.24.0"]
 
 [project.urls]
 Repository = "https://github.com/BeatAPI/comfyui-muse-video-2"
-Homepage = "https://docs.beatapi.io/api-reference/video-api/muse-video-2"
+Homepage = "https://beatapi.io/muse-video-2-api"
 Documentation = "https://docs.beatapi.io/api-reference/video-api/muse-video-2"
 
 [tool.comfy]
