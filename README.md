@@ -1,5 +1,7 @@
 <a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2"><img src="./assets/readme-hero.webp" width="100%" alt="ComfyUI Custom Nodes for Meta Muse Video 2 and Muse Image 2 via BeatAPI"></a>
 
+[YouTube · REST 教程](https://youtu.be/hC2K2Mi1SKA) · [vs Seedance 2.6](https://youtu.be/3VsSGC-UBGY) · [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)
+
 **Watch Walkthrough (YouTube):** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [Muse Image 2 API: $0.008 Pricing, Text & 10-Image Edit Live Test](https://www.youtube.com/watch?v=APan4yUcGqQ) (`00:00` Live Test · `00:35` Image 2 Prompts · `01:12` `reference_images` JSON · `03:00` Pricing & Retries)
 
 **Watch Budget & Pricing Test (YouTube):** [Muse Video 2 API Pricing: 125 Clips for $10? Real Costs at $0.01/s](https://www.youtube.com/watch?v=l9SFnLskI_A) · [Muse Video 2 API — 125 роликов за 833,20 ₽? (RU)](https://www.youtube.com/watch?v=Ugxzk2jEmuI)
