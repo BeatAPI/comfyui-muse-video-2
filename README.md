@@ -1,6 +1,10 @@
 <a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2"><img src="./assets/readme-hero.webp" width="100%" alt="ComfyUI Custom Nodes for Meta Muse Video 2 and Muse Image 2 via BeatAPI"></a>
 
-[YouTube · REST 教程](https://youtu.be/hC2K2Mi1SKA) · [vs Seedance 2.6](https://youtu.be/3VsSGC-UBGY) · [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)
+[**Try Muse Video 2**](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2) · [Prompt gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2) · [API docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2)
+
+[YouTube · REST](https://www.youtube.com/watch?v=hC2K2Mi1SKA) · [日本語](https://www.youtube.com/watch?v=NMXSH49ry20) · [한국어](https://www.youtube.com/watch?v=XeqUflSUJVY) · [Русский](https://www.youtube.com/watch?v=ZuYoNF8W6_s)\
+[vs Seedance 2.6](https://www.youtube.com/watch?v=3VsSGC-UBGY) · [日本語](https://www.youtube.com/watch?v=j4DKXfq4Mqg) · [한국어](https://www.youtube.com/watch?v=I5EDhvlm8tw) · [Русский](https://www.youtube.com/watch?v=hZEbmk3MnJY)\
+[Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)
 
 **Watch Walkthrough (YouTube):** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [Muse Image 2 API: $0.008 Pricing, Text & 10-Image Edit Live Test](https://www.youtube.com/watch?v=APan4yUcGqQ) (`00:00` Live Test · `00:35` Image 2 Prompts · `01:12` `reference_images` JSON · `03:00` Pricing & Retries)
 
