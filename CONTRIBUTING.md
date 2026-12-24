@@ -9,7 +9,7 @@ python3 -m unittest discover -s tests -p "test_*.py" -v
 
 ## Guidelines
 - Keep payloads strictly aligned with BeatAPI's live Muse 2 references:
-  - [Muse Video 2 API](https://docs.beatapi.io/api-reference/video-api/muse-video-2)
-  - [Muse Image 2 API](https://docs.beatapi.io/api-reference/image-api/muse-image-2)
+  - [Muse Video 2 API](https://beatapi.io/docs/api-reference/video-api/muse-video-2)
+  - [Muse Image 2 API](https://beatapi.io/docs/api-reference/image-api/muse-image-2)
 - Never introduce forbidden parameters that trigger HTTP 400 errors.
 - Keep `beatapi_client.py` free of extra HTTP dependencies (Python standard library + `Pillow` + `numpy`).
