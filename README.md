@@ -1,6 +1,6 @@
-<a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2"><img src="./assets/readme-hero.webp" width="100%" alt="ComfyUI Custom Nodes for Meta Muse Video 2 and Muse Image 2 via BeatAPI"></a>
+<a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=comfyui-muse-video-2"><img src="./assets/readme-hero.webp" width="100%" alt="ComfyUI Custom Nodes for Meta Muse Video 2 and Muse Image 2 via BeatAPI"></a>
 
-[**Try Muse Video 2**](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2) · [Prompt gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2) · [API docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2)
+[**Try Muse Video 2**](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=comfyui-muse-video-2) · [Prompt gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=comfyui-muse-video-2) · [API docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=comfyui-muse-video-2)
 
 [YouTube · REST](https://www.youtube.com/watch?v=hC2K2Mi1SKA) · [日本語](https://www.youtube.com/watch?v=NMXSH49ry20) · [한국어](https://www.youtube.com/watch?v=XeqUflSUJVY) · [Русский](https://www.youtube.com/watch?v=ZuYoNF8W6_s)\
 [vs Seedance 2.6](https://www.youtube.com/watch?v=3VsSGC-UBGY) · [日本語](https://www.youtube.com/watch?v=j4DKXfq4Mqg) · [한국어](https://www.youtube.com/watch?v=I5EDhvlm8tw) · [Русский](https://www.youtube.com/watch?v=hZEbmk3MnJY)\
@@ -10,7 +10,7 @@
 
 **Watch Budget & Pricing Test (YouTube):** [Muse Video 2 API Pricing: 125 Clips for $10? Real Costs at $0.01/s](https://www.youtube.com/watch?v=l9SFnLskI_A) · [Muse Video 2 API — 125 роликов за 833,20 ₽? (RU)](https://www.youtube.com/watch?v=Ugxzk2jEmuI)
 
-**[Muse Video 2 API](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2)** · **[Muse Image 2 API](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2)** · [Muse Video 2 Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2) · [Muse Image 2 Docs](https://beatapi.io/docs/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2) · [API Docs](https://beatapi.io/docs?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2) · [Dashboard](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2)
+**[Muse Video 2 API](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=comfyui-muse-video-2)** · **[Muse Image 2 API](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=referral&utm_campaign=comfyui-muse-video-2)** · [Muse Video 2 Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=comfyui-muse-video-2) · [Muse Image 2 Docs](https://beatapi.io/docs/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=referral&utm_campaign=comfyui-muse-video-2) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=comfyui-muse-video-2) · [API Docs](https://beatapi.io/docs?utm_source=github&utm_medium=referral&utm_campaign=comfyui-muse-video-2) · [Dashboard](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=comfyui-muse-video-2)
 
 # ComfyUI Custom Nodes for Meta Muse Video 2 & Muse Image 2 (BeatAPI)
 
@@ -39,7 +39,7 @@ cd comfyui-muse-video-2
 pip install -r requirements.txt
 ```
 
-Set your API key from the [BeatAPI Dashboard](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=comfyui-muse-video-2) before launching ComfyUI (recommended over saving keys in workflow JSONs):
+Set your API key from the [BeatAPI Dashboard](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=comfyui-muse-video-2) before launching ComfyUI (recommended over saving keys in workflow JSONs):
 
 ```bash
 export BEATAPI_API_KEY="sk-your-beatapi-key"
